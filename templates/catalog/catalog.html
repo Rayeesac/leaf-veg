@@ -25,7 +25,7 @@
       {% if banner.tag_label %}
       <p class="banner-tag">{{ banner.tag_label }}</p>
       {% endif %}
-      <h2 class="banner-heading">{{ banner.heading }}</h2>
+      <h1 class="banner-heading">{{ banner.heading }}</h1>
       {% if banner.subheading %}
       <p class="banner-sub">{{ banner.subheading }}</p>
       {% endif %}
@@ -139,14 +139,14 @@
   <!-- ===== Catalog Grid ===== -->
   <section class="catalog-main container">
     <div class="catalog-header">
-      <h1>
+      <h2>
         Vegetables Catalog
         {% if user.is_authenticated %}
         <a href="{% url 'catalog:vegetable_list' %}" class="cms-edit-btn" title="Manage Vegetables" aria-label="Manage Vegetables">
           <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M14.7 3.3a1 1 0 011.4 1.4l-9.9 9.9-2 .6.6-2 9.9-9.9z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         {% endif %}
-      </h1>
+      </h2>
       <p class="catalog-subtitle">Browse our available exotic vegetables.</p>
     </div>
 

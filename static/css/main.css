@@ -8,12 +8,12 @@
 
 :root {
   --green-dark:   #2E7D32;
-  --green-mid:    #388E3C;
+  --green-mid:    #a30819;
   --green-light:  #E8F5E9;
   --green-border: #C8E6C9;
   --charcoal:     #212121;
   --text-body:    #333333;
-  --text-muted:   #6B7280;
+  --text-muted:   #454c5b;
   --white:        #FFFFFF;
   --surface:      #F7F9F7;
   --danger:       #D32F2F;
@@ -343,7 +343,7 @@ img { max-width: 100%; display: block; }
 .site-footer {
   margin-top: auto;
   background: #325541;
-  color: rgba(255,255,255,.85);
+  color: #f2ecec;
   font-size: .85rem;
 }
 
@@ -451,7 +451,7 @@ img { max-width: 100%; display: block; }
 }
 
 .footer-link {
-  color: rgba(255,255,255,.85);
+  color: #f2ecec;
   text-decoration: none;
 }
 

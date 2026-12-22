@@ -5,6 +5,8 @@ app_name = 'catalog'
 
 urlpatterns = [
     path('', views.catalog, name='catalog'),
+    path('robots.txt', views.robots_txt, name='robots_txt'),
+    path('sitemap.xml', views.sitemap_xml, name='sitemap_xml'),
     path('vegetables/<int:pk>/', views.vegetable_detail, name='vegetable_detail'),
     # Banner management (staff)
     path('manage/banners/', views.banner_list, name='banner_list'),

@@ -106,6 +106,16 @@ def catalog(request):
     return render(request, 'catalog/catalog.html', context)
 
 
+def robots_txt(request):
+    """Serve the site's robots directives as plain text."""
+    return render(request, 'catalog/robots.txt', content_type='text/plain')
+
+
+def sitemap_xml(request):
+    """Serve the site's sitemap as XML."""
+    return render(request, 'catalog/sitemap.xml', content_type='application/xml')
+
+
 def vegetable_detail(request, pk):
     """Public detail page for a single vegetable."""
     veg = get_object_or_404(Vegetable, pk=pk)

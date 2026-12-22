@@ -5,7 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{% block title %}LEAFS Exotic Vegetables{% endblock %}</title>
-
+  <meta name="description" content="Discover fresh exotic vegetables at Leafs Exotic Vegetables. Explore our vegetable selection and contact us for availability, supply and business enquiries.">
+  <link rel="canonical" href="https://www.leafsexoticvegetables.in/">
   <link rel="icon" type="image/x-icon" href="{% static 'favicon.ico' %}" />
   <link rel="icon" type="image/png" sizes="16x16" href="{% static 'favicon-16x16.png' %}" />
   <link rel="icon" type="image/png" sizes="32x32" href="{% static 'favicon-32x32.png' %}" />
@@ -169,7 +170,74 @@
 
     </div>
   </footer>
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "LocalBusiness"],
+        "@id": "https://www.leafsexoticvegetables.in/#organization",
+        "name": "Leafs Exotic Vegetables",
+        "url": "https://www.leafsexoticvegetables.in/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.leafsexoticvegetables.in/#website",
+        "url": "https://www.leafsexoticvegetables.in/",
+        "name": "Leafs Exotic Vegetables",
+        "publisher": {
+          "@id": "https://www.leafsexoticvegetables.in/#organization"
+        },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.leafsexoticvegetables.in/#webpage",
+        "url": "https://www.leafsexoticvegetables.in/",
+        "name": "Leafs Exotic Vegetables",
+        "isPartOf": {
+          "@id": "https://www.leafsexoticvegetables.in/#website"
+        },
+        "about": {
+          "@id": "https://www.leafsexoticvegetables.in/#organization"
+        },
+        "inLanguage": "en-IN",
+        "hasPart": [
+          {
+            "@id": "https://www.leafsexoticvegetables.in/#about-us"
+          },
+          {
+            "@id": "https://www.leafsexoticvegetables.in/#contact"
+          }
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "@id": "https://www.leafsexoticvegetables.in/#about-us",
+        "name": "About Us",
+        "description": "Learn about Leafs Exotic Vegetables and our range of exotic vegetables.",
+        "about": {
+          "@id": "https://www.leafsexoticvegetables.in/#organization"
+        },
+        "isPartOf": {
+          "@id": "https://www.leafsexoticvegetables.in/#webpage"
+        }
+      },
+      {
+        "@type": "WebPageElement",
+        "@id": "https://www.leafsexoticvegetables.in/#contact",
+        "name": "Contact Us",
+        "description": "Contact Leafs Exotic Vegetables for enquiries about exotic vegetables.",
+        "about": {
+          "@id": "https://www.leafsexoticvegetables.in/#organization"
+        },
+        "isPartOf": {
+          "@id": "https://www.leafsexoticvegetables.in/#webpage"
+        }
+      }
+    ]
+  }
+  </script>
   {% block extra_js %}{% endblock %}
 </body>
 </html>
