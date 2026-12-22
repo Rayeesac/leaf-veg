@@ -204,22 +204,33 @@
 .banner-prev:hover,
 .banner-next:hover { background: rgba(255,255,255,.4); }
 
-.banner-dots { display: flex; gap: .45rem; align-items: center; }
+.banner-dots { display: flex; gap: 4px; align-items: center; }
 
 .dot {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.dot.active::before {
+  background: #fff;
+  transform: scale(1.3);
+}
+.dot::before {
+  content: "";
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: rgba(255,255,255,.4);
-  border: none;
-  cursor: pointer;
+  background: rgba(255, 255, 255, 0.4);
   transition: background 0.2s, transform 0.2s;
-  padding: 0;
-}
-
-.dot.active {
-  background: #fff;
-  transform: scale(1.3);
 }
 
 @media (max-width: 640px) {
