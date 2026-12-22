@@ -510,7 +510,7 @@ img { max-width: 100%; display: block; }
 }
 
 .footer-nav-link {
-  color: rgba(255,255,255,.6);
+  color: #eeeded;
   font-size: .78rem;
   text-decoration: none;
   white-space: nowrap;
