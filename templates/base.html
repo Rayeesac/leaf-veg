@@ -34,7 +34,7 @@
     #leaf-loader .orbit{position:absolute;inset:0;animation:leaf-spin 3.2s linear infinite}
     #leaf-loader .orbit span{position:absolute;top:-10px;left:50%;margin-left:-9px;width:18px;height:18px;background:#43a047;border-radius:0 100% 0 100%;transform:rotate(-20deg)}
     #leaf-loader .orbit span:nth-child(2){top:auto;bottom:-10px;background:#81c784;transform:rotate(160deg)}
-    #leaf-loader p{margin:0;font:500 15px/1.4 Inter,system-ui,sans-serif;color:#2e7d32;letter-spacing:.04em}
+    #leaf-loader p{margin:0 auto;font:500 15px/1.4 Inter,system-ui,sans-serif;color:#2e7d32;letter-spacing:.04em}
     #leaf-loader p small{display:block;margin-top:4px;font-size:12px;font-weight:400;color:#6b8f6e;opacity:0;transition:opacity .6s}
     #leaf-loader.slow p small{opacity:1}
     @keyframes leaf-spin{to{transform:rotate(360deg)}}
@@ -50,7 +50,7 @@
       <div class="orbit"><span></span><span></span></div>
       <img src="{% static 'logo.png' %}" alt="LEAFS" />
     </div>
-    <p>Fresh greens loading…<small>Waking up the server, thanks for your patience.</small></p>
+    <p>Fresh greens loading…</p>
   </div>
   <script>
     (function(){
