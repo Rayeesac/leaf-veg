@@ -2,6 +2,8 @@ from django.urls import path
 from . import views
 
 app_name = 'catalog'
+from django.conf import settings
+from django.conf.urls.static import static
 
 urlpatterns = [
     path('', views.catalog, name='catalog'),
@@ -25,3 +27,7 @@ urlpatterns = [
     # Contact info editing
     path('manage/contact/edit/', views.contact_edit, name='contact_edit'),
 ]
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
