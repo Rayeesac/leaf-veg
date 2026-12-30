@@ -62,7 +62,7 @@ if _db_url:
     DATABASES = {
         'default': dj_database_url.config(
             default=_db_url,
-            conn_max_age=600,
+            conn_max_age=0,
             ssl_require=not DEBUG,
         )
     }
@@ -75,6 +75,8 @@ else:
             'PASSWORD': config('DB_PASSWORD', default=''),
             'HOST': config('DB_HOST', default='127.0.0.1'),
             'PORT': config('DB_PORT', default='5432'),
+            'CONN_MAX_AGE': 0,
+            'CONN_HEALTH_CHECKS': True,
         }
     }
 
